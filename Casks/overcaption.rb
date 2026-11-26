@@ -1,6 +1,6 @@
 cask "overcaption" do
-  version "0.5.1"
-  sha256 "6135ab124de0410f0552cf119de686aebd7fa6ddda162e12e2972f362ae9e2d5"
+  version "0.5.2"
+  sha256 "9093aa9ed8f5f3bc9007a7d796212564ebf36ae7cf41b5c95bb5233e6016bcab"
 
   url "https://github.com/overcaption/overcaption/releases/download/v#{version}/Overcaption-#{version}-mac-arm64.dmg"
   name "Overcaption"
